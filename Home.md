@@ -1,4 +1,4 @@
-# TravelingTips
+# TravelingTips <img src="https://image.flaticon.com/icons/svg/201/201623.svg" height="48" width="48" > 
 
 ### ¿Qué es TravelingTips?
 Es una aplicación para poder compartir viajes realizados y poder planear un futuro viaje basándose en los viajes de los demás.
