@@ -14,7 +14,7 @@ Si ambos pasos se realizaron, se habilitará un botón para poder continuar a la
 Si ambos pasos re realizaron, se habilitará un botón para poder guardar el viaje.
 
 ### Diagrama del caso de uso:
-<agregar imagen del diagrama>
+![](https://github.com/camilagarcia113/travelingtips/blob/develop/doc%20images/usecase-createTravel.jpg)
 
 ## Diagrama del modelo de datos:
-<agregar imagen del diagrama>
+![](https://github.com/camilagarcia113/travelingtips/blob/develop/doc%20images/entrega1-classes.jpg)
