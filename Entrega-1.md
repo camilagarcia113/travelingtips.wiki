@@ -18,5 +18,7 @@ Si ambos pasos se realizaron, se habilitará un botón para poder guardar el via
 
 TODO: (Fer) Que quede una sola burbuja por el momento con el único caso de uso *Crear viaje*
 
-## Diagrama del modelo de datos:
+## Diagrama de la arquitectura
 ![](https://github.com/camilagarcia113/travelingtips/blob/develop/doc%20images/entrega1-classes.jpg)
+
+TODO: (Fer) ver explicación en anotador de papel
