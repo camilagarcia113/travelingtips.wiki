@@ -14,11 +14,8 @@ Si ambos pasos se realizaron, se habilitará un botón para poder continuar a la
 Si ambos pasos se realizaron, se habilitará un botón para poder guardar el viaje.
 
 ### Diagrama del caso de uso:
-![](https://github.com/camilagarcia113/travelingtips/blob/develop/doc%20images/usecase-createTravel.jpg)
+![](https://github.com/camilagarcia113/travelingtips/blob/master/doc%20images/usecase-createTravel.png)
 
-TODO: (Fer) Que quede una sola burbuja por el momento con el único caso de uso *Crear viaje*
 
 ## Diagrama de la arquitectura
-![](https://github.com/camilagarcia113/travelingtips/blob/develop/doc%20images/entrega1-classes.jpg)
-
-TODO: (Fer) ver explicación en anotador de papel
+![](https://github.com/camilagarcia113/travelingtips/blob/master/doc%20images/diagrama-arq.png)
