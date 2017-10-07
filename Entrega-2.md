@@ -13,4 +13,4 @@ Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla princip
 Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla principal, en la barra superior hay un botón para acceder al perfil. Allí se ven los viajes creados, clickear en el boton correspondiente para borrarlo.
 
 ### Diagrama del caso de uso:
-![](https://github.com/camilagarcia113/travelingtips/blob/master/doc%20images/usecase-createTravel.png)
+![](https://github.com/camilagarcia113/travelingtips/blob/develop/doc%20images/usecases-entrega2.png)
