@@ -10,7 +10,7 @@ Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla princip
 Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla principal, allí hay un input donde se pueden escribir palabras y así buscar viajes que contengan lo que se escribió en el titulo.
 
 ### Caso de uso: Buscar viaje por lugar
-Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla principal, allí hay un mapa donde se pueden agregar un marcador y asi buscar viajes que hayan pasado por ese lugar marcado.
+Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla principal, allí hay un mapa donde se pueden agregar un marcador y así buscar viajes que hayan pasado por ese lugar marcado.
 
 ### Diagrama del caso de uso:
 ![](https://github.com/camilagarcia113/travelingtips/blob/develop/doc%20images/usecases-entrega3.png)
