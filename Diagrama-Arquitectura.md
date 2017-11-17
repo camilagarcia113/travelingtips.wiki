@@ -1,3 +1,3 @@
 ## Diagrama de arquitectura del caso de uso 'Crear viaje'
 
-[link a imagen]
+![](https://github.com/camilagarcia113/travelingtips/blob/master/doc%20images/architecture_diagram.png)
