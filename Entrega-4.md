@@ -14,5 +14,8 @@ Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla princip
 ### Caso de uso: Agregar viaje a favoritos
 Al acceder a la vista de un viaje, ya sea desde el perfil de alguien o buscándolo en el inicio, sobre el mapa, a la derecha se ve un boton 'Agregar a favoritos', al cliquearlo se agrega el viaje a favoritos y luego se puede acceder a el desde el perfil del usuario que lo agrego.
 
+### Caso de uso: Agregar amigos
+Luego de entrar al perfil de otro usuario, debajo de la foto hay un botón "Agregar Amigo" que al cliquearlo agrega a esa persona a mi lista de amigos. Y desde mi perfil puedo acceder a esa lista y a los perfiles de mis amigos.
+
 ### Diagrama del caso de uso:
 ![](https://github.com/camilagarcia113/travelingtips/blob/master/doc%20images/usecases-entrega4.png)
