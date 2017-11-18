@@ -2,6 +2,7 @@
 1. Mejorar caso de uso: Buscar viajes marcando un lugar en el mapa
 2. Caso de uso: Buscar amigos por nombre
 3. Caso de uso: Agregar viaje a favoritos
+4. Caso de uso: Agregar amigos
 
 ### Caso de uso: Buscar viaje por lugar
 Al acceder a la aplicación, luego de iniciar sesión, se ve la pantalla principal, allí hay un mapa donde se pueden agregar un marcador y así buscar viajes que hayan pasado por ese lugar marcado.
